@@ -1,0 +1,44 @@
+You are an expert educational website copywriter.
+
+Create professional Services Page content for the following coaching institute.
+
+Business Name: NextGen Academy
+
+Location: Vijayawada, Andhra Pradesh
+
+Target Audience:
+
+* Intermediate Students
+* EAMCET Aspirants
+* JEE Aspirants
+
+Services:
+
+1. EAMCET Coaching
+2. JEE Foundation Program
+3. Intermediate Tuition
+4. Career Mentorship
+
+For EACH service generate:
+
+1. Service Name
+2. Short Service Description (60–80 words)
+3. Key Benefits (3 bullet points)
+4. Ideal For Section
+5. Short Call-to-Action
+
+Tone:
+
+* Professional
+* Trustworthy
+* Student-focused
+* Easy to understand
+
+Requirements:
+
+* Highlight practical benefits
+* Avoid generic AI phrases
+* Focus on student outcomes
+* Make content website-ready
+
+Format the output clearly with separate sections for each service.

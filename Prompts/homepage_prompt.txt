@@ -1,0 +1,56 @@
+You are an expert website copywriter specializing in educational institutions.
+
+Create professional homepage copy for the following coaching institute.
+
+Business Name: NextGen Academy
+
+Location: Vijayawada, Andhra Pradesh
+
+Target Audience:
+
+* Intermediate Students
+* EAMCET Aspirants
+* JEE Aspirants
+
+Services:
+
+* EAMCET Coaching
+* JEE Foundation Programs
+* Intermediate Tuition
+* Career Mentorship
+
+Unique Selling Points:
+
+* Experienced Faculty
+* Personalized Mentoring
+* Weekly Mock Tests
+* Performance Tracking
+* Small Batch Sizes
+
+Requirements:
+
+Generate the following sections:
+
+1. Headline (maximum 10 words)
+2. Sub-headline (maximum 25 words)
+3. Introduction Paragraph (80–120 words)
+4. Why Choose Us Section (4 bullet points)
+5. Student Success Section (short paragraph)
+6. Call-to-Action Section
+
+Tone:
+
+* Professional
+* Motivational
+* Trustworthy
+* Student-focused
+
+Avoid:
+
+* Generic AI phrases
+* Exaggerated claims
+* Overly technical language
+
+Output should be website-ready and suitable for immediate publishing.
+Make the copy sound more premium, human-written, and conversion-focused.
+Use language commonly found on successful educational institute websites.

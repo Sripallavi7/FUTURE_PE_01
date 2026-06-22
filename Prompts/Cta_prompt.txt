@@ -1,0 +1,50 @@
+You are an expert website copywriter specializing in educational institutions.
+
+Create high-converting Call-to-Action (CTA) sections for the following coaching institute.
+
+Business Name: NextGen Academy
+
+Location: Vijayawada, Andhra Pradesh
+
+Target Audience:
+
+* Intermediate Students
+* EAMCET Aspirants
+* JEE Aspirants
+* Parents
+
+Services:
+
+* EAMCET Coaching
+* JEE Foundation Program
+* Intermediate Tuition
+* Career Mentorship
+
+Generate:
+
+1. Primary Enrollment CTA
+2. Free Counseling CTA
+3. Parent Trust CTA
+4. Limited Seats CTA
+5. Contact/Visit CTA
+
+For each CTA include:
+
+* Headline
+* Supporting Text (30–50 words)
+* Button Text
+
+Tone:
+
+* Professional
+* Trustworthy
+* Motivational
+* Student-focused
+
+Requirements:
+
+* Focus on academic success and student growth
+* Build trust with both students and parents
+* Encourage immediate action
+* Avoid generic AI phrases
+* Make the content website-ready
